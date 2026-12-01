@@ -2,33 +2,70 @@
 
 # Pedro Braga de Lima
 
-[![Desenvolvedor Java Full Stack Júnior](https://img.shields.io/badge/Desenvolvedor-Java_Full_Stack_Júnior-2563EB?style=for-the-badge)](https://blima-p.github.io/Portfolio/)
+[![Desenvolvedor Backend Java](https://img.shields.io/badge/Desenvolvedor-Backend_Java-2563EB?style=for-the-badge)](https://blima-p.github.io/Portfolio/)
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/655b6604-f9b6-4058-8620-5f69eaf540bd/linked_in_profile)
 
-**Desenvolvimento de software · Java · Spring · Cloud · Dados**
+**Java · Spring · PostgreSQL**
 
-Estudante de Engenharia de Software na UCB e estagiário de desenvolvimento na CAESB.
-Trabalho com sistemas web corporativos, APIs, persistência, segurança e integração entre serviços.
+Disponível para vagas júnior · Brasília · presencial, híbrido ou remoto
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-2563EB?style=for-the-badge)](https://blima-p.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrobragadelima/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:PbL0812@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pbl0812@gmail.com)
 [![Lattes](https://img.shields.io/badge/Currículo_Lattes-005A9C?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/7355607472728751)
 
 </div>
 
 ## Sobre mim
 
-Atuo no desenvolvimento, na manutenção e na migração de sistemas web corporativos da CAESB,
-participando do levantamento de requisitos, implementação de funcionalidades, correções e
-validação de entregas.
+Estudante de Engenharia de Software na UCB (conclusão prevista no 2º semestre de 2027) e estagiário
+de desenvolvimento na CAESB, onde atuo no desenvolvimento, na manutenção e na migração de sistemas
+web corporativos, participando do levantamento de requisitos, da implementação de funcionalidades,
+de correções e da validação de entregas.
 
 Minha principal experiência está em **Java, Spring, JPA/Hibernate, SQL Server e JSF/PrimeFaces**,
 com integração por REST, controle de acesso, versionamento e testes. Também desenvolvo projetos
 com JavaScript, React, Python, Pandas e AWS.
 
-Estou aberto a oportunidades como **Desenvolvedor Java Júnior**, **Analista de Sistemas Júnior**
-ou **Desenvolvedor Full Stack Júnior**, em formato presencial, híbrido ou remoto.
+Procuro uma vaga **júnior de Desenvolvedor Backend Java**, em formato presencial, híbrido ou remoto.
+
+## Projetos em destaque
+
+Os dois primeiros têm estudo de caso no portfólio.
+
+### [SocialTech](https://github.com/Blima-P/SocialTech) · [site no ar](https://blima-p.github.io/SocialTech/) · [estudo de caso](https://blima-p.github.io/Portfolio/projetos/socialtech.html)
+
+Site educativo acessado por QR Code na lixeira de compostagem da UCB (projeto de extensão UCB + Enactus).
+Fui **mantenedor** num time de 10 estudantes: arquitetura, CI/CD, revisão de PRs e acessibilidade.
+**111 dos 131 PRs mergeados** são meus.
+
+`Astro` `TypeScript` `GitHub Actions` `Playwright`
+
+### [Carteira API](https://github.com/Blima-P/carteira-api) · [estudo de caso](https://blima-p.github.io/Portfolio/projetos/carteira-api.html)
+
+API REST de carteira digital: transferências ACID com lock pessimista, idempotência com reenvio do
+comprovante, extrato paginado por cursor, testes de concorrência com PostgreSQL real e 7 ADRs.
+
+`Java 21` `Spring Boot` `Spring Modulith` `PostgreSQL` `JWT` `Docker`
+
+### [Portfólio](https://github.com/Blima-P/Portfolio) · [site no ar](https://blima-p.github.io/Portfolio/)
+
+Site bilíngue em HTML, CSS e JavaScript puro, sem build: Lighthouse 100 no celular, zero violações
+no axe, regressão visual e testes Playwright no CI, ADRs e CHANGELOG.
+
+`HTML` `CSS` `JavaScript` `GitHub Actions` `Playwright`
+
+### [Painel Semanal](https://github.com/Blima-P/painel-semanal) · [app no ar](https://blima-p.github.io/painel-semanal/)
+
+PWA pessoal de hábitos, metas e tarefas da semana: instalável, funciona offline, sem login, dados no
+aparelho, backup em JSON e widget de iPhone via Scriptable.
+
+`HTML` `CSS` `JavaScript` `Service Worker`
+
+### Em andamento
+
+- [InvestStart](https://github.com/Blima-P/InvestStart): app educativo de investimentos para iniciantes. Só a fase 0 (fundação) está pronta: API FastAPI, frontend React + TypeScript, CI e Docker Compose.
+- [credit-default-prediction](https://github.com/Blima-P/credit-default-prediction): estudo de Machine Learning com dados públicos da UCI. Por enquanto, exploração dos dados e separação treino/teste; nenhum modelo treinado ainda.
 
 ## Stack
 
@@ -49,43 +86,14 @@ ou **Desenvolvedor Full Stack Júnior**, em formato presencial, híbrido ou remo
 
 </div>
 
-## Projetos em destaque
-
-### [Carteira API](https://github.com/Blima-P/carteira-api)
-
-API REST pessoal para carteira digital, com autenticação JWT, transferências ACID, idempotência,
-testes de integração, documentação arquitetural e decisões registradas em ADRs.
-
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `Docker`
-
-### [SocialTech](https://github.com/Blima-P/SocialTech)
-
-Plataforma de educação ambiental desenvolvida como projeto de extensão da UCB, com guia de descarte,
-compostagem, pontos de coleta, quiz educativo e formulário de avaliação.
-
-`Astro` `TypeScript` `HTML` `CSS`
-
-### [Portfólio](https://github.com/Blima-P/Portfolio)
-
-Portfólio responsivo e bilíngue, com temas claro e escuro, integração com a API do GitHub, terminal
-interativo e qualidade validada por testes, lint e Lighthouse.
-
-`HTML` `CSS` `JavaScript` `GitHub Actions` `Playwright`
-
 ## Certificação e cursos
 
 - **Certificação profissional:** [AWS Certified Cloud Practitioner](https://www.credly.com/badges/655b6604-f9b6-4058-8620-5f69eaf540bd/linked_in_profile) — AWS, 2026
 - **Curso concluído:** [Supervised Machine Learning: Regression and Classification](https://coursera.org/verify/GWAOD4JYC1WC) — Stanford Online, 2026
 - **Curso concluído:** [Data Analysis with Pandas and Python](https://www.udemy.com/certificate/UC-42831794-09f7-4631-b16b-dcc3bab77404/) — Udemy, 2026
 
-## Atualmente
-
-- Desenvolvendo e evoluindo sistemas corporativos na CAESB
-- Aprofundando Java, arquitetura de software, AWS e análise de dados
-- Cursando Engenharia de Software na UCB, conclusão prevista para dezembro de 2027
-
 ---
 
 <div align="center">
-  <sub>Brasília, DF · Disponível para atuação presencial, híbrida ou remota.</sub>
+  <sub>Brasília, DF · <a href="https://blima-p.github.io/Portfolio/">blima-p.github.io/Portfolio</a> · <a href="https://www.linkedin.com/in/pedrobragadelima/">linkedin.com/in/pedrobragadelima</a></sub>
 </div>
